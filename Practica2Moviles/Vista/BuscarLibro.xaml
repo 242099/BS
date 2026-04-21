@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica2Moviles.Vista.BuscarLibro"
+             Title="BuscarLibro">
+    <VerticalStackLayout Padding="30,0" Spacing="25">
+        <Image 
+Source="libreria1.jpg" 
+HeightRequest="100" 
+Aspect="AspectFit" 
+HorizontalOptions="Center" 
+SemanticProperties.Description="libreria" />
+        <HorizontalStackLayout>
+            <Entry x:Name="BuscaTxt" Placeholder="ISBN" WidthRequest="200" 
+/>
+            <ImageButton Source="buscar.jpg" WidthRequest="50"  
+                     Margin="20,0,0,0" 
+                     Aspect="AspectFit" Clicked="BuscarButton_Clicked"/>
+        </HorizontalStackLayout>
+        <VerticalStackLayout x:Name="Edicion" IsVisible="False"  
+Grid.Row="1"  
+                 Margin="10,0,0,10" BackgroundColor="White">
+            <Label x:Name="IdTxt" />
+            <Label x:Name="IsbnTxt"/>
+            <Entry x:Name="TituloTxt"  Placeholder="Título libro" />
+            <Entry x:Name="AutorTxt" Placeholder="Autor"  />
+            <Entry x:Name="EditTxt" Placeholder="Editorial" />
+            <Entry x:Name="EdicionTxt" Placeholder="NumeroEdicion" 
+Keyboard="Numeric"/>
+            <Entry x:Name="CatTxt" Placeholder="Categoria"/>
+            <HorizontalStackLayout HorizontalOptions="CenterAndExpand" 
+Padding="15">
+                <Button x:Name="GuardarBtn" Text="Actualizar" 
+Clicked="Modificar_Clicked" />
+                <Button x:Name="EliminaBtn" Text="Eliminar" 
+Clicked="Eliminar_Clicked" Margin="10,0"/>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

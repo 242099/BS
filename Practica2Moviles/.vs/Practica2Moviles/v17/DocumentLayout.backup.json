@@ -1,0 +1,328 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\vercategorias.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\vercategorias.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\contentpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:contentpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\verlibros.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\verlibros.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\control\\serviciocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:control\\serviciocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\modelo\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:modelo\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\modelo\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:modelo\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\control\\serviciolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:control\\serviciolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\control\\serviciodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:control\\serviciodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\vercategorias.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\vercategorias.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\agregarcategoria.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\agregarcategoria.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\agregarcategoria.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\agregarcategoria.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\verlibros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\verlibros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\buscarlibro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\buscarlibro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|d:\\visual studio proyects\\source\\repos\\practica2moviles\\vista\\buscarlibro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BCEDB9A-0E69-40AD-8393-550F5F93FB5B}|Practica2Moviles.csproj|solutionrelative:vista\\buscarlibro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-20T15:42:10.904Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContentPage.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\ContentPage.cs",
+              "RelativeDocumentMoniker": "ContentPage.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\ContentPage.cs",
+              "RelativeToolTip": "ContentPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T04:37:21.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T03:16:10.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T03:15:49.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VerLibros.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerLibros.xaml.cs",
+              "RelativeDocumentMoniker": "Vista\\VerLibros.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerLibros.xaml.cs",
+              "RelativeToolTip": "Vista\\VerLibros.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:12:47.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VerLibros.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerLibros.xaml",
+              "RelativeDocumentMoniker": "Vista\\VerLibros.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerLibros.xaml",
+              "RelativeToolTip": "Vista\\VerLibros.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T03:12:11.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BuscarLibro.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\BuscarLibro.xaml.cs",
+              "RelativeDocumentMoniker": "Vista\\BuscarLibro.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\BuscarLibro.xaml.cs",
+              "RelativeToolTip": "Vista\\BuscarLibro.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwDcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:10:34.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BuscarLibro.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\BuscarLibro.xaml",
+              "RelativeDocumentMoniker": "Vista\\BuscarLibro.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\BuscarLibro.xaml",
+              "RelativeToolTip": "Vista\\BuscarLibro.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T03:10:06.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VerCategorias.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerCategorias.xaml.cs",
+              "RelativeDocumentMoniker": "Vista\\VerCategorias.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerCategorias.xaml.cs",
+              "RelativeToolTip": "Vista\\VerCategorias.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:06:13.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VerCategorias.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerCategorias.xaml",
+              "RelativeDocumentMoniker": "Vista\\VerCategorias.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\VerCategorias.xaml",
+              "RelativeToolTip": "Vista\\VerCategorias.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T03:05:42.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AgregarCategoria.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\AgregarCategoria.xaml.cs",
+              "RelativeDocumentMoniker": "Vista\\AgregarCategoria.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\AgregarCategoria.xaml.cs",
+              "RelativeToolTip": "Vista\\AgregarCategoria.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T00:24:25.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AgregarCategoria.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\AgregarCategoria.xaml",
+              "RelativeDocumentMoniker": "Vista\\AgregarCategoria.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Vista\\AgregarCategoria.xaml",
+              "RelativeToolTip": "Vista\\AgregarCategoria.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T00:22:45.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:43:34.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServicioCategoria.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Control\\ServicioCategoria.cs",
+              "RelativeDocumentMoniker": "Control\\ServicioCategoria.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Control\\ServicioCategoria.cs",
+              "RelativeToolTip": "Control\\ServicioCategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:34:33.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServicioLibro.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Control\\ServicioLibro.cs",
+              "RelativeDocumentMoniker": "Control\\ServicioLibro.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Control\\ServicioLibro.cs",
+              "RelativeToolTip": "Control\\ServicioLibro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:22:26.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServicioDB.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Control\\ServicioDB.cs",
+              "RelativeDocumentMoniker": "Control\\ServicioDB.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Control\\ServicioDB.cs",
+              "RelativeToolTip": "Control\\ServicioDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:15:39.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Modelo\\Categoria.cs",
+              "RelativeDocumentMoniker": "Modelo\\Categoria.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Modelo\\Categoria.cs",
+              "RelativeToolTip": "Modelo\\Categoria.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:13:46.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Modelo\\Libro.cs",
+              "RelativeDocumentMoniker": "Modelo\\Libro.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica2Moviles\\Modelo\\Libro.cs",
+              "RelativeToolTip": "Modelo\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:06:48.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

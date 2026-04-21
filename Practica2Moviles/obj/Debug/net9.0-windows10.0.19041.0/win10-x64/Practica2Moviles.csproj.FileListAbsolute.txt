@@ -1,0 +1,12 @@
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\Practica2Moviles.csproj.AssemblyReference.cache
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\mauiimage.inputs
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\mauifont.inputs
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\mauisplash.inputs
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\mauimanifest.stamp
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\Platforms\Windows\App.g.i.cs
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\Platforms\Windows\App.g.cs
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\XamlTypeInfo.g.cs
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\Platforms\Windows\App.xaml
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\Platforms\Windows\App.xbf
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\XamlSaveStateFile.xml
+D:\Visual Studio proyects\source\repos\Practica2Moviles\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\Practica2Moviles.GeneratedMSBuildEditorConfig.editorconfig

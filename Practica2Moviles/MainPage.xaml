@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica2Moviles.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+            <Image
+                Source="librerial.jpg"
+                HeightRequest="100"
+                Aspect="AspectFit"
+                HorizontalOptions="Center"
+                SemanticProperties.Description="libreria" />
+
+            <Grid RowDefinitions="Auto, Auto, Auto, *, Auto, Auto, *" RowSpacing="15" Margin="15">
+                <Button Grid.Row="0" Text="Nuevo Libro" Clicked="Button_Clicked" HorizontalOptions="Center"/>
+
+                <VerticalStackLayout x:Name="Edicion" IsVisible="False" Grid.Row="1" Margin="10,0,10,0" BackgroundColor="White">
+                    <Label x:Name="IdTxt" />
+                    <Entry x:Name="IsbnTxt" Placeholder="ISBN"/>
+                    <Entry x:Name="TituloTxt" Placeholder="Título libro" />
+                    <Entry x:Name="AutorTxt" Placeholder="Autor" />
+                    <Entry x:Name="EditTxt" Placeholder="Editorial" />
+                    <Picker x:Name="CatLst" Title="Selecciona una categoria" />
+                    <Entry x:Name="EdicionTxt" Placeholder="NumeroEdicion" Keyboard="Numeric"/>
+
+                    <HorizontalStackLayout HorizontalOptions="Center" Padding="15">
+                        <Button x:Name="GuardarBtn" Text="Guardar" Clicked="GuardarBtn_Clicked" />
+                        <Button x:Name="Cancelar" Text="Cancelar" Clicked="Cancelar_Clicked" Margin="10,0"/>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

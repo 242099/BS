@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica2Moviles.Vista.VerCategorias"
+             Title="Ver Categorías">
+
+    <VerticalStackLayout>
+        <Image
+            Source="librerial.jpg"
+            HeightRequest="100"
+            Aspect="AspectFit"
+            HorizontalOptions="Center"
+            SemanticProperties.Description="libreria" />
+        <VerticalStackLayout>
+            <Button Text="Ver categorías" Clicked="Actualiza_Clicked" Margin="20"/>
+            <Label Text="Lista de categorías" FontSize="Subtitle" Margin="20"/>
+        </VerticalStackLayout>
+        <ScrollView>
+            <CollectionView x:Name="ListaCategoria" Margin="15,0,20,0">
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout ItemSpacing="5" Orientation="Vertical" />
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Padding="10,5" HorizontalOptions="CenterAndExpand">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="5"/>
+                            </Border.StrokeShape>
+                            <Grid ColumnDefinitions="Auto, 15, Auto">
+                                <Label Grid.Row="1" Grid.Column="0"
+                                    HorizontalOptions="Center"
+                                    Text="{Binding idCategoria}" />
+                                <Label Grid.Row="1" Grid.Column="2"
+                                    HorizontalOptions="End"
+                                    Text="{Binding nombre}" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </ScrollView>
+    </VerticalStackLayout>
+
+</ContentPage>

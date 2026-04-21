@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica2Moviles.Vista.AgregarCategoria"
+             Title="Agrega Categoria">
+    <VerticalStackLayout>
+        <Label
+            Text="Agregar categoria"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />
+        <Entry x:Name="CategoriaTxt" Placeholder="Nombre de categoria" Margin="15"/>
+        <HorizontalStackLayout HorizontalOptions="CenterAndExpand" Padding="15">
+            <Button x:Name="GuardarBtn" Text="Guardar" Clicked="GuardarBtn_Clicked" />
+            <Button x:Name="Cancelar" Text="Cancelar" Clicked="Cancelar_Clicked" Margin="10,0"/>
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

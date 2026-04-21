@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica2Moviles.Vista.VerLibros"
+             Title="VerLibros">
+    <VerticalStackLayout>
+        <Image 
+        Source="libreria1.jpg" 
+        HeightRequest="100" 
+        Aspect="AspectFit" 
+        HorizontalOptions="Center" 
+        SemanticProperties.Description="libreria" />
+        <HorizontalStackLayout>
+
+            <Button Text="Ver libros" Clicked="Actualiza_Clicked" 
+Margin="20,0,0,0"/>
+            <Label  Text="Lista de libros" FontSize="Subtitle" />
+        </HorizontalStackLayout>
+
+        <ScrollView>
+            <CollectionView x:Name="ListaLibro">
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout ItemSpacing="5" 
+Orientation="Vertical" />
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate >
+                    <DataTemplate>
+                        <Border Padding="10,5" 
+HorizontalOptions="FillAndExpand">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="5"/>
+                            </Border.StrokeShape>
+                            <Grid 
+RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto" 
+                                  ColumnDefinitions="Auto,*">
+                                <Label Grid.Row="0" Grid.Column="0" 
+Text="Título" FontAttributes="Bold" />
+                                <Label Grid.Row="0" Grid.Column="1" 
+HorizontalOptions="End" 
+                                       Text="{Binding titulo}" />
+
+                                <Label Grid.Row="1" Grid.Column="0" 
+Text="Autor" FontAttributes="Bold" />
+                                <Label Grid.Row="1" Grid.Column="1" 
+HorizontalOptions="End" 
+                                        Text="{Binding autor}"  />
+
+                                <Label Grid.Row="2" Grid.Column="0" 
+Text="Editorial" FontAttributes="Bold" />
+                                <Label Grid.Row="2" Grid.Column="1" 
+HorizontalOptions="End" 
+                                           Text="{Binding editorial}"  />
+
+                                <Label Grid.Row="3" Grid.Column="0" 
+Text="ISBN" FontAttributes="Bold" />
+                                <Label Grid.Row="3" Grid.Column="1" 
+HorizontalOptions="End" 
+                                    Text="{Binding isbn}"  />
+                                <Label Grid.Row="4" Grid.Column="0" 
+Text="Edición No." FontAttributes="Bold" />
+                                <Label Grid.Row="4" Grid.Column="1" 
+HorizontalOptions="End" 
+Text="{Binding numeroEdicion}"  />
+                                <Label Grid.Row="5" Grid.Column="0" 
+Text="Categoría" FontAttributes="Bold" />
+                                <Label Grid.Row="5" Grid.Column="1" 
+HorizontalOptions="End" 
+Text="{Binding categoria}"  />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </ScrollView>
+    </VerticalStackLayout>
+</ContentPage>
